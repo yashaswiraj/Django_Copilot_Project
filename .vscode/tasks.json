@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Django Server",
+			"type": "shell",
+			"command": "C:/Users/yashaswi.a.raj/Desktop/Django_Copilot_Project/.venv/Scripts/python.exe manage.py runserver",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
